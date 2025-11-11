@@ -4,11 +4,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "test": "vitest",
-    "test:watch": "vitest --watch",
-    "preview": "vite preview"
+  "dev": "vite",
+  "typecheck": "tsc -b",
+  "build": "vite build",
+  "test": "vitest",
+  "test:watch": "vitest --watch",
+  "preview": "vite preview"
   },
   "dependencies": {
     "@emotion/react": "^11.13.3",
