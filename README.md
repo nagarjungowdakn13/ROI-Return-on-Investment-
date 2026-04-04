@@ -59,10 +59,3 @@ npm run build
 
 - This is a standard Vite + React app. For Vercel, connect the repository and use `npm run build` as the build command and `dist/` as the output directory. For Netlify, do the same.
 
-## Next steps I can take
-
-- Create a clean commit history (squash or split edits into logical commits) and push to your GitHub repo.
-- Deploy to Vercel and provide a public URL.
-- Add unit tests for utilities (ROI, sorting) and a small e2e smoke test.
-
-If you want me to deploy the app now, I can prepare a Vercel-ready deployment setup and attempt to deploy (I will need your confirmation and optionally a GitHub push or repository access). If you'd rather run locally first, run the dev server and check the manual verification checklist above, then paste any issues back here and I'll iterate.
