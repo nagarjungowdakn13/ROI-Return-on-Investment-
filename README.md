@@ -59,3 +59,12 @@ npm run build
 
 - This is a standard Vite + React app. For Vercel, connect the repository and use `npm run build` as the build command and `dist/` as the output directory. For Netlify, do the same.
 
+<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/ab1b1433-1fbb-4335-b8b3-aae0d14cd155" />
+
+<img width="1481" height="811" alt="image" src="https://github.com/user-attachments/assets/6451303b-e970-42a7-b8bc-d7993b21c323" />
+
+<img width="1498" height="800" alt="image" src="https://github.com/user-attachments/assets/256531bc-495e-4bc8-a250-b65c251edb0a" />
+
+<img width="1146" height="625" alt="image" src="https://github.com/user-attachments/assets/3a196990-286f-4aae-ad20-5a6f79af8735" />
+
+<img width="1144" height="888" alt="image" src="https://github.com/user-attachments/assets/12170290-4314-49e1-a27c-b7bde9da10e7" />
